@@ -614,7 +614,8 @@
    .fam-who-grid, .fam-story-grid{display:grid;grid-template-columns:1fr;gap:22px;align-items:start}
    .fam-who-img, .fam-story-photo-img{max-width:360px;width:100%;margin:0 auto;border-radius:12px;box-shadow:0 20px 40px rgba(8,6,20,0.25);object-fit:cover;display:block}
    .fam-story-photo-cap{font-size:0.86rem;color:var(--fam-ink-soft);margin-top:10px;text-align:center}
-   .fam-who .fam-reveal p,.fam-story .fam-reveal p{font-size:1rem;color:var(--fam-white);line-height:1.7}
+   .fam-who .fam-reveal p{font-size:1rem;color:var(--fam-ink);line-height:1.7}
+   .fam-story .fam-reveal p{font-size:1rem;color:var(--fam-white);line-height:1.7}
 }
 
 @media (max-width:560px){
