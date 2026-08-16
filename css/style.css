@@ -524,3 +524,106 @@
 .fam-newsletter-social a{width:40px;height:40px;border:1px solid rgba(255,255,255,.3);border-radius:50%;display:flex;align-items:center;justify-content:center;}
 .fam-newsletter-social a:hover{border-color:var(--fam-gold);}
 @media(max-width:560px){.fam-newsletter-form{flex-direction:column;}}
+
+/* ============================================================
+    Mobile: Premium UI/UX Enhancements
+    These overrides improve spacing, typography, and interactions
+    for a clean, modern mobile experience.
+    ============================================================ */
+@media (max-width:900px){
+   .fam-header-inner{padding:12px 18px;align-items:center;}
+   .fam-logo-img{width:84px;height:auto;transition:width .22s ease;}
+   .fam-logo-text{display:none;} /* keep header minimal on mobile */
+   .fam-nav-toggle{display:block;}
+   .fam-nav-links{position:fixed;inset:64px 12px 16px 12px;background:rgba(255,255,255,0.96);backdrop-filter:blur(8px);box-shadow:0 20px 40px rgba(36,31,39,0.12);border-radius:14px;flex-direction:column;padding:20px;gap:10px;transform:translateY(-8px);opacity:0;pointer-events:none;transition:all .22s ease;}
+   .fam-nav-links.fam-open{transform:translateY(0);opacity:1;pointer-events:auto;}
+   .fam-nav-links a{font-size:17px;padding:14px 16px;border-radius:10px;background:transparent;color:var(--fam-deep-purple);width:100%;display:block;text-align:left;font-weight:700;border-bottom:none;}
+   .fam-nav-links a:hover{background:rgba(90,35,122,0.06);}
+   .fam-nav .fam-btn-donate{display:inline-flex;box-shadow:0 10px 30px rgba(90,35,122,0.12);border-radius:999px;padding:12px 20px;}
+   .fam-hero-home{padding:88px 0 64px;background:linear-gradient(160deg,var(--fam-deep-purple) 0%, var(--fam-primary-purple) 70%);}
+   .fam-hero-home h1{font-size:2.1rem;text-align:center;margin-bottom:10px;}
+   .fam-hero-home .fam-hero-sub{font-size:1rem;text-align:center;max-width:92%;margin-left:auto;margin-right:auto;color:var(--fam-lavender);}
+   .fam-hero-cta{flex-direction:column;gap:12px;align-items:center;}
+   .fam-hero-cta .fam-btn{width:100%;max-width:320px;border-radius:12px;padding:14px 18px;font-size:16px;}
+   .fam-wwd-grid{grid-template-columns:1fr;gap:18px;}
+   .fam-wwd-card{border-radius:12px;box-shadow:0 14px 40px rgba(36,31,39,0.08);padding:22px;background:var(--fam-off-white);}
+   .fam-fact-card{border-radius:12px;box-shadow:0 10px 30px rgba(36,31,39,0.06);padding:20px;}
+   .fam-story-photo-img{border-radius:8px;}
+   .fam-reveal{transition:opacity .45s ease, transform .45s ease;}
+}
+
+/* About page: wider text column on desktop for better reading */
+@media (min-width:901px){
+   .page-about .fam-who-grid{display:grid;grid-template-columns:42% 58%;gap:48px;align-items:center}
+   .page-about .fam-who-img{max-width:420px;width:100%;border-radius:12px;box-shadow:0 20px 40px rgba(8,6,20,0.12);object-fit:cover}
+   .page-about .fam-who-grid .fam-reveal:nth-child(2){max-width:820px}
+}
+
+@media (max-width:560px){
+   .fam-header-inner{padding:10px 14px;}
+   .fam-logo-img{width:72px;}
+   .fam-hero-home{padding:64px 0 48px;}
+   .fam-hero-home h1{font-size:1.8rem;}
+   .fam-hero-home .fam-hero-sub{font-size:.98rem;padding:0 6px;}
+   .fam-hero-cta .fam-btn{max-width:100%;padding:12px 14px;font-size:15px;border-radius:10px;}
+   .fam-nav-links{inset:64px 8px 12px 8px;padding:18px;}
+   .fam-footer-grid{grid-template-columns:1fr;gap:22px;}
+   .fam-footer-bottom{flex-direction:column;gap:8px;align-items:center;text-align:center;}
+   .fam-footer-brand .fam-logo-img{width:40px;}
+   .fam-footer a{font-size:15px;}
+}
+
+/* Ensure consistent logo sizing across header and footer */
+.fam-logo-img{height:auto;max-width:140px;display:inline-block;object-fit:contain}
+.fam-header .fam-logo-img{max-width:86px}
+.fam-footer .fam-logo-img{max-width:36px;height:auto}
+@media (max-width:900px){
+   .fam-header .fam-logo-img{max-width:72px}
+}
+@media (max-width:560px){
+   .fam-header .fam-logo-img{max-width:56px}
+   .fam-footer .fam-logo-img{max-width:30px}
+}
+
+/* Mobile refinements: typography, spacing, touch targets, structure */
+@media (max-width:900px){
+   :root{ --fam-base-font-size:16px; }
+   .fam-root{font-size:var(--fam-base-font-size);line-height:1.6;}
+   .fam-root h1{font-size:clamp(1.6rem,4.4vw,2.1rem);} /* scale headings for readability */
+   .fam-root h2{font-size:clamp(1.25rem,3.8vw,1.6rem);} 
+   .fam-root h3{font-size:1.05rem;}
+   .fam-wrap{padding:0 18px;} /* tighter horizontal padding on mobile */
+   .fam-nav-toggle{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:10px;background:transparent;border:1px solid transparent;margin-left:6px;}
+   .fam-nav-toggle:focus{outline:3px solid rgba(198,161,91,0.18);} 
+   .fam-nav-toggle span{background:var(--fam-deep-purple);height:2px;width:18px;border-radius:2px;}
+   .fam-nav-links{color:var(--fam-ink);}
+   .fam-nav-links a{color:var(--fam-ink);}
+   .fam-nav-links a.fam-active{background:linear-gradient(90deg, rgba(198,161,91,0.06), transparent);}
+   .fam-btn{min-height:44px;padding:12px 16px;border-radius:12px;} /* comfortable tap targets */
+   .fam-btn svg{margin-right:8px;} 
+   .fam-fact-card p,.fam-wwd-card p{font-size:0.98rem;line-height:1.6;color:var(--fam-ink-soft);} 
+   .fam-story .fam-story-quote{font-size:1.05rem;padding-left:18px;} 
+   .fam-footer{padding:36px 0 26px;} 
+   .fam-footer a{color:var(--fam-off-white);} 
+   .fam-footer .fam-footer-brand{align-items:center;gap:12px;} 
+   /* spacing adjustments for lists and nav */
+   .fam-nav-links a{padding-left:14px;padding-right:14px;} 
+   .fam-res-lists-grid .fam-res-col ul li{margin-bottom:14px;} 
+
+   /* Stack image and text for Who/Story sections and improve image presentation */
+   .fam-who-grid, .fam-story-grid{display:grid;grid-template-columns:1fr;gap:22px;align-items:start}
+   .fam-who-img, .fam-story-photo-img{max-width:360px;width:100%;margin:0 auto;border-radius:12px;box-shadow:0 20px 40px rgba(8,6,20,0.25);object-fit:cover;display:block}
+   .fam-story-photo-cap{font-size:0.86rem;color:var(--fam-ink-soft);margin-top:10px;text-align:center}
+   .fam-who .fam-reveal p,.fam-story .fam-reveal p{font-size:1rem;color:var(--fam-white);line-height:1.7}
+}
+
+@media (max-width:560px){
+   /* Compact mobile: slightly smaller headings but maintain readability */
+   .fam-root{font-size:15.5px;}
+   .fam-hero-home h1{font-size:1.6rem;}
+   .fam-wwd-card h3{font-size:1.02rem;} 
+   .fam-facts-head h2{font-size:1.25rem;} 
+   .fam-wrap{padding:0 14px;} 
+   .fam-hero-home .fam-hero-sub{font-size:.95rem;} 
+   .fam-footer-bottom{font-size:0.9rem;} 
+}
